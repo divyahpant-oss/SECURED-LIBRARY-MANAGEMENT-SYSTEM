@@ -1,0 +1,6 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "gcc": true,
+        "2_32": true
+    }
+}
